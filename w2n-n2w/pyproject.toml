@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "w2n_n2w"
-version = "0.1.0"
+version = "0.1.1"
 description = "Convert numbers to words and words to numbers in Python"
 readme = "README.md"
 requires-python = ">=3.10"
